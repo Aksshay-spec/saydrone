@@ -1,0 +1,11 @@
+[11-Oct-2025 08:38:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'ke26ivcsgnt3_drone.admin' doesn't exist in /home/ke26ivcsgnt3/public_html/admin/index.php:24
+Stack trace:
+#0 /home/ke26ivcsgnt3/public_html/admin/index.php(24): PDOStatement->execute()
+#1 {main}
+  thrown in /home/ke26ivcsgnt3/public_html/admin/index.php on line 24
+[11-Oct-2025 08:53:33 UTC] PHP Warning:  session_start(): open(/home/ke26ivcsgnt3/public_html/admin/sessions/master/sess_18cf2432dd03ea0184cec2185623f7cf, O_RDWR) failed: No such file or directory (2) in /home/ke26ivcsgnt3/public_html/admin/logout.php on line 14
+[11-Oct-2025 08:53:33 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /home/ke26ivcsgnt3/public_html/admin/sessions/master) in /home/ke26ivcsgnt3/public_html/admin/logout.php on line 14
+[11-Oct-2025 08:58:01 UTC] PHP Warning:  session_start(): open(/home/ke26ivcsgnt3/public_html/admin/sessions/master/sess_decadee5d25bde3acfec0ce4da26d702, O_RDWR) failed: No such file or directory (2) in /home/ke26ivcsgnt3/public_html/admin/logout.php on line 14
+[11-Oct-2025 08:58:01 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /home/ke26ivcsgnt3/public_html/admin/sessions/master) in /home/ke26ivcsgnt3/public_html/admin/logout.php on line 14
+[02-Jan-2026 13:27:27 UTC] PHP Warning:  session_start(): open(/home/ke26ivcsgnt3/public_html/admin/sessions/master/sess_ba112a51db452507242f078864c5292c, O_RDWR) failed: No such file or directory (2) in /home/ke26ivcsgnt3/public_html/admin/logout.php on line 14
+[02-Jan-2026 13:27:27 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /home/ke26ivcsgnt3/public_html/admin/sessions/master) in /home/ke26ivcsgnt3/public_html/admin/logout.php on line 14
